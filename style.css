@@ -1,0 +1,14 @@
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.generateBox{
+  margin-top: 100px;
+  padding: 10px;
+
+}
+.button{
+  padding: 20px;
+}
